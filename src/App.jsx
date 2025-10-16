@@ -1,5 +1,15 @@
+import Card from './Card';
+
 function App() {
-  return <div>App</div>;
+  return (
+    <div className="container">
+      <div className="row">
+        <div className="col-6 mx-auto mt-3">
+          <Card />
+        </div>
+      </div>
+    </div>
+  );
 }
 
 export default App;
